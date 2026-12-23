@@ -1,0 +1,18 @@
+{
+  "name": "solaris-dev-shop",
+  "version": "0.70.1",
+  "description": "61 specialist workflows, a chief of staff and executable local helpers.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": {
+    "name": "Solaris Technologies",
+    "email": "shehryar@solaristek.com",
+    "url": "https://solaristek.com"
+  },
+  "homepage": "https://solaristek.com",
+  "keywords": [
+    "solaris-dev-shop",
+    "agent-skills"
+  ]
+}
