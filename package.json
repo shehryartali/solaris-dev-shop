@@ -14,5 +14,10 @@
   "keywords": [
     "solaris-dev-shop",
     "agent-skills"
-  ]
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
 }
